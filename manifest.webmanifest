@@ -1,0 +1,10 @@
+{
+  "name": "WardMD",
+  "short_name": "WardMD",
+  "description": "Offline-friendly patient management for WardMD.",
+  "display": "standalone",
+  "start_url": "./index.html",
+  "scope": "./",
+  "background_color": "#08141f",
+  "theme_color": "#08141f"
+}

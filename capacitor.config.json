@@ -1,0 +1,9 @@
+{
+  "appId": "com.wardmd.app",
+  "appName": "WardMD",
+  "webDir": ".",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
